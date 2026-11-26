@@ -1,7 +1,7 @@
-/* Click-to-enlarge for screenshots on project pages.
+/* Click-to-enlarge for screenshots on project pages and for the art gallery.
 
-   Every image inside a <figure> in .project becomes a button that opens the
-   full image in a modal <dialog>. Nothing needs to be added to a page's
+   Every image inside a <figure> in .project or .gallery becomes a button that
+   opens the full image in a modal <dialog>. Nothing needs to be added to a page's
    markup. Without JavaScript the images simply stay as plain pictures.
 
    The dialog closes with the X button, a click on the dark background, or
@@ -10,7 +10,7 @@
 (function () {
 	'use strict';
 
-	var images = document.querySelectorAll('.project figure img');
+	var images = document.querySelectorAll('.project figure img, .gallery figure img');
 	if (!images.length || typeof HTMLDialogElement === 'undefined') return;
 
 	var dialog = document.createElement('dialog');
@@ -32,10 +32,11 @@
 
 	// Images taller than this (height / width) are cropped on the page and
 	// scroll in the enlarged view. The page crop (40rem tall) is in styles.css.
+	// Gallery art is never cropped, so it always fits the screen instead.
 	var TALL_RATIO = 1.3;
 
 	function open(img) {
-		var tall = img.naturalWidth > 0 && img.naturalHeight / img.naturalWidth > TALL_RATIO;
+		var tall = !img.closest('.gallery') && img.naturalWidth > 0 && img.naturalHeight / img.naturalWidth > TALL_RATIO;
 		scroller.classList.toggle('is-tall', tall);
 		if (tall) {
 			scroller.tabIndex = 0;

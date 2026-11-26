@@ -1125,3 +1125,40 @@ main {
 	white-space: nowrap;
 	pointer-events: none;
 }
+
+/* Art gallery: pictures keep their own proportions and flow into columns */
+.gallery-grid {
+	columns: 16rem;
+	column-gap: var(--space-2);
+	list-style: none;
+	margin: var(--space-3) 0 0;
+	padding: 0;
+}
+
+.gallery-item {
+	break-inside: avoid;
+	margin: 0 0 var(--space-2);
+}
+
+.gallery-item figure {
+	margin: 0;
+}
+
+.gallery .zoom-button {
+	max-width: none;
+}
+
+.gallery .zoom-button img {
+	width: 100%;
+	max-width: none;
+	max-height: none;
+	height: auto;
+	border: 1px solid var(--color-border);
+	border-radius: 6px;
+	background: var(--color-border);
+}
+
+.gallery-empty {
+	margin-top: var(--space-3);
+	color: var(--color-muted);
+}
