@@ -8,6 +8,7 @@
 	<meta name="description" content="Portfolio of Eva Cihak, a full-stack web developer and designer.">
 	<link rel="stylesheet" href="css/styles.css">
 	<script src="js/theme.js"></script>
+	<script src="js/nav.js" defer></script>
 </head>
 
 <body>
@@ -16,20 +17,24 @@
 	<header class="site-header">
 		<div class="container">
 			<a class="site-title" href="index.html">Eva Cihak</a>
-			<nav class="site-nav" aria-label="Main">
-				<ul>
-					<li><a href="index.html" aria-current="page">Home</a></li>
-					<li><a href="projects.html">Projects</a></li>
-					<li><a href="art.html">Art</a></li>
-					<li><a href="resume.html">Resume</a></li>
-					<li>
-						<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme" hidden>
-							<svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-							<svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-						</button>
-					</li>
-				</ul>
-			</nav>
+			<div class="header-actions">
+				<nav class="site-nav" id="site-nav" aria-label="Main">
+					<ul>
+						<li><a href="index.html" aria-current="page">Home</a></li>
+						<li><a href="projects.html">Projects</a></li>
+						<li><a href="art.html">Art</a></li>
+						<li><a href="resume.html">Resume</a></li>
+					</ul>
+				</nav>
+				<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme" hidden>
+					<svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+					<svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+				</button>
+				<button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu" title="Menu" hidden>
+					<svg class="icon-menu" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+					<svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+				</button>
+			</div>
 		</div>
 	</header>
 
@@ -83,6 +88,54 @@
 								height="417.07" rx="32" ry="32" transform="translate(367.93 -52.13) rotate(90)" />
 							<rect id="cork-surface" class="corkboard-cls-1" x="64.76" y="-39.51" width="290.56"
 								height="394.82" rx="21.8" ry="21.8" transform="translate(367.93 -52.13) rotate(90)" />
+						</g>
+					</svg>
+				</a>
+				<a class="item obj i-art" href="art.html" tabindex="-1" aria-hidden="true">
+					<svg class="art" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250">
+						<defs>
+							<style>
+								.frame-cls-1 {
+									fill: #a06a3c;
+									stroke: url(#frame-grad-1);
+									stroke-width: 3px;
+									stroke-miterlimit: 10;
+								}
+
+								.frame-cls-2 {
+									fill: #fcfdf7;
+									stroke: #662d91;
+									stroke-width: 2px;
+								}
+
+								.frame-cls-3 {
+									fill: none;
+									stroke: #662d91;
+									stroke-width: 1.5px;
+									stroke-linecap: round;
+								}
+							</style>
+							<linearGradient id="frame-grad-1" x1="0" y1="22" x2="200" y2="248" gradientUnits="userSpaceOnUse">
+								<stop offset="0" stop-color="#f632ff" />
+								<stop offset="1" stop-color="#662d91" />
+							</linearGradient>
+							<clipPath id="frame-clip">
+								<rect x="16" y="37" width="168" height="196" rx="3" />
+							</clipPath>
+						</defs>
+
+						<g id="art-frame">
+							<polyline class="frame-cls-3" points="44,23 100,4 156,23" />
+							<circle cx="100" cy="4.5" r="3" fill="#662d91" />
+							<rect class="frame-cls-1" x="1.5" y="22" width="197" height="226" rx="8" ry="8" />
+							<rect id="art-canvas" class="frame-cls-2" x="16" y="37" width="168" height="196" rx="3" ry="3" />
+							<g clip-path="url(#frame-clip)">
+								<circle cx="136" cy="86" r="21" fill="#ffd497" />
+								<path d="M16 233V172C48 142 80 160 112 176C142 190 166 168 184 152V233Z" fill="#b72fcf" />
+								<path d="M16 233V204C52 184 90 214 132 200C156 192 172 196 184 190V233Z" fill="#662d91" />
+								<path d="M30 70c8-14 16 14 24 0s16 14 24 0" fill="none" stroke="#0d9196" stroke-width="3" stroke-linecap="round" />
+								<path d="M60 112l3 7 8 1-6 5 2 8-7-4-7 4 2-8-6-5 8-1z" fill="#f632ff" />
+							</g>
 						</g>
 					</svg>
 				</a>
@@ -366,6 +419,7 @@
 				</div>
 				<a class="chip c-resume" href="resume.html">Resume</a>
 				<a class="chip c-projects" href="projects.html">Projects</a>
+				<a class="chip c-art" href="art.html">Art</a>
 			</div>
 		</div>
 	</main>
@@ -377,4 +431,4 @@
 	</footer>
 </body>
 
-</html>
+</html>
