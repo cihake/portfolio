@@ -20,11 +20,6 @@
 		"alt": "Four landscape paintings in a grid: a spring night with blossoming trees and a crescent moon, a snowy winter mountain scene in a blizzard, a sunny summer park with a bench, and a golden autumn tree at sunset."
 	},
 	{
-		"file": "chameleon-wyvern.webp",
-		"title": "Chameleon Wyvern",
-		"alt": "A painted creature design of a horned chameleon with dragon wings perched on a mossy branch, with a pencil sketch above of its skeleton built from gears and cogs."
-	},
-	{
 		"file": "cat-owl-creature.webp",
 		"title": "Cat-Owl Creature Design",
 		"alt": "Character sheet of a purple winged cat creature with a skull face, shown standing and in a spread-wing pose, with several head expression studies and a three-heart color palette on a periwinkle background."
@@ -33,5 +28,20 @@
 		"file": "cat-axolotl-creature.webp",
 		"title": "Cat-Axolotl Creature Design",
 		"alt": "Sketch sheet of a fluffy round-glasses-wearing creature with leaf-like ears and a feathery tail, drawn in many poses, with colored purple-and-pink versions with green leaf ears and faint outlines."
+	},
+	{
+		"file": "muscle-studies.webp",
+		"title": "Muscle Studies",
+		"alt": "Two anatomy studies in gray tones: a leg with the foot flat on the ground, and a muscular figure seen from behind, arms hanging, one hand gripping a handle."
+	},
+	{
+		"file": "cubism-color-study.webp",
+		"title": "Cubism Color Study",
+		"alt": "Still life in flat, angular shapes and a dark palette of greens, browns and oranges, with a skull, wine bottles, a trumpet, a hanging plant and a patterned tablecloth."
+	},
+	{
+		"file": "nighttime-self-portrait.webp",
+		"title": "Nighttime Self-Portrait",
+		"alt": "Self-portrait of a person in round glasses sitting with hands resting on a knee, lit in dim red and purple tones against a near-black background."
 	}
 ]
