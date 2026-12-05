@@ -43,5 +43,15 @@
 		"file": "nighttime-self-portrait.webp",
 		"title": "Nighttime Self-Portrait",
 		"alt": "Myself, crouched atop my desk chair, hands resting on knees, illuminated by dim red and purple tones against a black background."
+	},
+	{
+		"file": "portrait-study.webp",
+		"title": "Portrait Study",
+		"alt": "Digital portrait of a young woman with dark hair and bangs, her face dark and softly lit in teal, blue and magenta light, with small white freckle highlights and a handwritten signature at lower right."
+	},
+	{
+		"file": "pokemon-stickers.webp",
+		"title": "Pokémon Fan Art",
+		"alt": "Cute sticker-style illustrations of Bulbasaur, Squirtle, Charmander, Pikachu and Eevee on a glowing blue and purple background."
 	}
 ]
